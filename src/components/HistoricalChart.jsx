@@ -155,7 +155,7 @@ function HistoricalChart({ data, period, loading }) {
       <div className="mt-4 flex justify-end">
         <button
           onClick={exportChart}
-          className="text-sm text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300 font-medium"
+          className="text-sm text-red-600 dark:text-red-400 hover:text-red-700 dark:hover:text-red-300 font-medium"
         >
           Export as PNG
         </button>

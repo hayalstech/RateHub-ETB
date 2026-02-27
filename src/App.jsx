@@ -56,18 +56,18 @@ function App() {
   const toggleDarkMode = () => setDarkMode(!darkMode)
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
+    <div className="min-h-screen bg-red-100 dark:bg-red-900/30">
       {/* Header */}
-      <header className="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700">
+      <header className="bg-white dark:bg-gray-800 shadow-sm border-b border-red-200 dark:border-red-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-primary-600 rounded-lg flex items-center justify-center">
+              <div className="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-lg">ETB</span>
               </div>
               <div>
                 <h1 className="text-xl font-bold text-gray-900 dark:text-white">RateHub ETB</h1>
-                <p className="text-sm text-gray-500 dark:text-gray-400">Ethiopian Birr Exchange Rates</p>
+                <p className="text-sm text-red-700 dark:text-red-400">Ethiopian Birr Exchange Rates</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
@@ -94,7 +94,7 @@ function App() {
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {error && (
-          <div className="mb-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
+          <div className="mb-6 p-4 bg-red-100 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
             <p className="text-red-700 dark:text-red-400">{error}</p>
           </div>
         )}
@@ -118,8 +118,8 @@ function App() {
                       onClick={() => setChartPeriod(days)}
                       className={`px-3 py-1 text-sm rounded-md transition-colors ${
                         chartPeriod === days
-                          ? 'bg-primary-600 text-white'
-                          : 'bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-600'
+                          ? 'bg-red-600 text-white'
+                          : 'bg-gray-100 dark:bg-gray-700 text-red-600 dark:text-red-400 hover:bg-gray-200 dark:hover:bg-gray-600'
                       }`}
                     >
                       {days}D
@@ -135,9 +135,9 @@ function App() {
       </main>
 
       {/* Footer */}
-      <footer className="bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 mt-12">
+      <footer className="bg-white dark:bg-gray-800 border-t border-red-200 dark:border-red-800 mt-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <p className="text-center text-sm text-gray-500 dark:text-gray-400">
+          <p className="text-center text-sm text-red-700 dark:text-red-400">
             RateHub ETB - Ethiopian Birr Exchange Rate Converter
           </p>
           <p className="text-center text-xs text-gray-400 dark:text-gray-500 mt-1">

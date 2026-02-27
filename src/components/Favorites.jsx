@@ -39,7 +39,7 @@ function Favorites({ rates }) {
     return (
       <div className="card">
         <div className="flex items-center space-x-2 mb-4">
-          <Heart className="w-5 h-5 text-primary-600 dark:text-primary-400" />
+          <Heart className="w-5 h-5 text-red-600 dark:text-red-400" />
           <h2 className="text-lg font-semibold text-gray-900 dark:text-white">Favorite Pairs</h2>
         </div>
         <p className="text-sm text-gray-500 dark:text-gray-400 text-center py-4">
@@ -52,7 +52,7 @@ function Favorites({ rates }) {
   return (
     <div className="card">
       <div className="flex items-center space-x-2 mb-4">
-        <Heart className="w-5 h-5 text-primary-600 dark:text-primary-400 fill-current" />
+        <Heart className="w-5 h-5 text-red-600 dark:text-red-400 fill-current" />
         <h2 className="text-lg font-semibold text-gray-900 dark:text-white">Favorite Pairs</h2>
       </div>
 
@@ -72,7 +72,7 @@ function Favorites({ rates }) {
               </div>
               <div className="flex items-center space-x-3">
                 {rates ? (
-                  <span className="text-sm font-medium text-primary-600 dark:text-primary-400">
+                  <span className="text-sm font-medium text-red-600 dark:text-red-400">
                     {formatRate(rate)}
                   </span>
                 ) : (

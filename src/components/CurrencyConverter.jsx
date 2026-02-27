@@ -77,13 +77,13 @@ function CurrencyConverter({ rates, loading }) {
   return (
     <div className="card">
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-lg font-semibold text-gray-900 dark:text-white">Currency Converter</h2>
+        <h2 className="text-lg font-semibold text-red-700 dark:text-red-400">Currency Converter</h2>
         <button
           onClick={toggleFavorite}
           className={`p-2 rounded-lg transition-colors ${
             isFavorite 
               ? 'bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400' 
-              : 'bg-gray-100 dark:bg-gray-700 text-gray-400 dark:text-gray-500 hover:bg-gray-200 dark:hover:bg-gray-600'
+              : 'bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 hover:bg-red-200 dark:hover:bg-red-600'
           }`}
           title={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
         >
@@ -94,7 +94,7 @@ function CurrencyConverter({ rates, loading }) {
       <div className="space-y-4">
         {/* Amount Input */}
         <div>
-          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+          <label className="block text-sm font-medium text-red-600 dark:text-red-400 mb-2">
             Amount
           </label>
           <input
@@ -109,7 +109,7 @@ function CurrencyConverter({ rates, loading }) {
 
         {/* From Currency */}
         <div>
-          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+          <label className="block text-sm font-medium text-red-600 dark:text-red-400 mb-2">
             From
           </label>
           <select
@@ -129,16 +129,16 @@ function CurrencyConverter({ rates, loading }) {
         <div className="flex justify-center">
           <button
             onClick={handleSwap}
-            className="p-2 bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 rounded-full transition-colors"
+            className="p-2 bg-red-100 dark:bg-red-900/30 hover:bg-red-200 dark:hover:bg-red-600 rounded-full transition-colors"
             title="Swap currencies"
           >
-            <ArrowRightLeft className="w-5 h-5 text-gray-600 dark:text-gray-400" />
+            <ArrowRightLeft className="w-5 h-5 text-red-600 dark:text-red-400" />
           </button>
         </div>
 
         {/* To Currency */}
         <div>
-          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+          <label className="block text-sm font-medium text-red-600 dark:text-red-400 mb-2">
             To
           </label>
           <select
@@ -155,9 +155,9 @@ function CurrencyConverter({ rates, loading }) {
         </div>
 
         {/* Result */}
-        <div className="mt-6 p-4 bg-primary-50 dark:bg-primary-900/20 rounded-lg border border-primary-200 dark:border-primary-800">
-          <p className="text-sm text-gray-600 dark:text-gray-400 mb-1">Converted Amount</p>
-          <p className="text-2xl font-bold text-primary-700 dark:text-primary-400">
+        <div className="mt-6 p-4 bg-red-100 dark:bg-red-900/20 rounded-lg border border-red-200 dark:border-red-800">
+          <p className="text-sm text-red-600 dark:text-red-400 mb-1">Converted Amount</p>
+          <p className="text-2xl font-bold text-red-700 dark:text-red-400">
             {loading ? (
               <span className="animate-pulse">Loading...</span>
             ) : (
